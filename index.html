@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المفكرة اليومية</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">📔 مفكرة</div>
+        <nav>
+            <ul>
+                <li><a href="#" class="link active" data-target="home">الرئيسية</a></li>           
+                <li><a href="#" class="link" data-target="add">إضافة مفكرة</a></li>
+                <li><a href="#" class="link" data-target="view">عرض المفكرات</a></li>
+                <li><a href="#" class="link" data-target="about">عنا</a></li>
+
+            </ul>
+        </nav>
+        <button id="theme" class="btn-toggle">🌙</button>
+    </header>
+
+    <main class="box">
+        
+        <section id="home" class="page active">
+            <div class="hero-box">
+                <div class="hero-text">
+                    <h1>اهلا بك في المفكرة الشخصية</h1>
+                    <p>اكتب يومياتك مذكراتك مواعيدك بخصوصية تامة وحافظ عليها في مكان امن .</p>
+                    <br>
+                    <button class="btn" onclick="navigateTo('add')">ابدأ الكتابة ✍️</button>
+            </div>
+                <div class="hero-image">
+                    <img src="note.jpg">
+                </div>
+            </div>
+        </section>
+
+        <section id="add" class="page">
+            <h2>إضافة مفكرة جديدة</h2>
+            <form id="noteform">
+                <div class="form-group">
+                    <label for="notetitle">عنوان المفكرة:</label>
+                    <input type="text" id="notetitle" placeholder="أدخل عنوانا قصيرا...">
+                    <span class="error-msg" id="title-error">هذا الحقل مطلوب</span>
+                </div>
+                
+                <div class="form-group">
+                    <label for="notetext">التفاصيل :</label>
+                    <textarea id="notetext" rows="6" placeholder="اكتب مفكرتك اليومية..."></textarea>
+                    <span class="error-msg" id="content-error">لا يمكنك حفظ مفكرة فارغة</span>
+                </div>
+
+                <button type="submit" class="btn">حفظ المفكرة في الذاكرة 💾</button>
+            </form>
+        </section>
+
+        <section id="view" class="page">
+            <h2>مفكراتك المحفوظة</h2>
+            <div id="notebox" class="notegrid">
+                </div>
+        </section>
+
+        <section id="about" class="page">
+            <h2>عن المشروع :</h2>
+            <br>
+            <p>موقع "المفكرة اليومية" يساعد المستخدمين على تدوين أفكارهم وتخزينها محلياً متيحاً تجربة تصفح مريحة وسريعة.</p>
+            <br>
+            <hr>
+            <br>
+            <h2>عمل :</h2>
+            <br>
+            <ul class="work">
+                <li><strong>عبدالرحمن فضل علي عبدالباقي</strong></li>
+            </ul>
+            <br>
+            <hr>
+            <br>
+            <h2>إشراف :</h2>
+            <br>
+            <ul class="work">
+                <li><strong>المهندس/ عبدالسلام عبدالرب</strong></li>
+            </ul>
+            <br>
+            <hr>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>جميع الحقوق محفوظة 2026 - جامعة تعز</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
